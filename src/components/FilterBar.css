@@ -1,0 +1,64 @@
+.filterbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+
+.filterbar__left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filterbar__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  white-space: nowrap;
+}
+
+.filterbar__checkbox-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.filterbar__checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: #1b2a4a;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.filterbar__checkbox-label {
+  font-size: 14px;
+  color: #111111;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.filterbar__clear {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #374151;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.filterbar__clear:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}

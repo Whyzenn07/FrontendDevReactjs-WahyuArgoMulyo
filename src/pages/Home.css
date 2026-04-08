@@ -1,0 +1,147 @@
+.home {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.home__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 48px 48px 80px;
+}
+
+.home__header {
+  margin-bottom: 32px;
+}
+
+.home__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 52px;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.home__subtitle {
+  font-size: 15px;
+  color: #6b7280;
+  max-width: 600px;
+  line-height: 1.65;
+}
+
+.home__divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 0;
+}
+
+.home__section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #111111;
+  margin: 36px 0 28px;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 48px;
+}
+
+@media (max-width: 900px) {
+  .home__container {
+    padding: 32px 24px 60px;
+  }
+  .home__title {
+    font-size: 38px;
+  }
+  .home__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .home__grid {
+    gap: 48px 64px;
+  }
+}
+
+.home__loading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 60px 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.home__spinner {
+  width: 24px;
+  height: 24px;
+  border: 2.5px solid #e5e7eb;
+  border-top-color: #1b2a4a;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.home__empty {
+  text-align: center;
+  padding: 80px 0;
+  color: #6b7280;
+}
+
+.home__empty p {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.home__empty-btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #1b2a4a;
+  border: 1px solid #1b2a4a;
+  padding: 10px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: transparent;
+  transition: background 0.15s, color 0.15s;
+}
+
+.home__empty-btn:hover {
+  background: #1b2a4a;
+  color: white;
+}
+
+.home__load-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 56px;
+}
+
+.home__load-btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #111111;
+  border: 1px solid #d1d5db;
+  padding: 14px 56px;
+  border-radius: 2px;
+  cursor: pointer;
+  background: transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.home__load-btn:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
